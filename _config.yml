@@ -1,0 +1,29 @@
+# Jekyll site configuration for Pongly website
+# Hosted on GitHub Pages
+
+title: Pongly
+description: Table tennis league management app
+url: "https://nishino052.github.io"
+baseurl: "/pongly-website"
+
+# Theme (GitHub Pages supported)
+theme: minima
+
+# Markdown engine
+markdown: kramdown
+highlighter: rouge
+
+# Permalink structure (clean URLs)
+permalink: /:path/
+
+# Plugins (GitHub Pages allowed)
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Build settings
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - .gitignore
